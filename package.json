@@ -1,0 +1,23 @@
+{
+  "name": "agent-replay-bench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Replay tasks you have already solved, let agents work on them, and let the tests decide. The benchmark proves itself first.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": "^22.18 || ^24 || >=26" },
+  "scripts": {
+    "demo": "node demo/demo.ts",
+    "bench": "node src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}
